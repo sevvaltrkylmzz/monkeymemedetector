@@ -1,0 +1,9 @@
+{
+  "thumbs_up":   ["memes/monkey_pointing.jpg"],
+  "smile":       ["memes/monkey_peace.jpg"],
+  "surprised":   ["memes/monkey_surprised.jpg"],
+  "neutral":     ["memes/monkey_neutral.jpg"],
+  "flirty":      ["memes/monkey_suspicious.jpg"],
+  "thinking":    ["memes/monkey_thinking.jpg"],
+  "hands_raised":["memes/monkey_peace.jpg"]
+}
